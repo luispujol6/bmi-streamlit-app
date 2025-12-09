@@ -1,5 +1,13 @@
 import streamlit as st
 
+# Configure page settings
+st.set_page_config(
+    page_title="Luis' BMI Calculator",      # what appears in the browser tab
+    page_icon="⚖️",                         # can be emoji or path to an image file
+    layout="centered",                      # "centered" or "wide"
+    initial_sidebar_state="collapsed"       # "auto", "expanded", "collapsed"
+)
+
 # Title of the app
 st.title("BMI Calculator")
 
